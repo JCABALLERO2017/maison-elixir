@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   ArrowRight,
   Check,
@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { Perfume, STORE_CONFIG, formatCOP } from '../data/perfumes';
+import { scrollToSection } from '../utils/navigation';
 import { ImageWithFallback } from './ImageWithFallback';
 
 export interface CartItem {
@@ -64,6 +65,24 @@ export function CartDrawer({
     address: '',
     paymentMethod: 'Contraentrega',
   });
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setConfirmedWhatsappUrl(null);
+        setFormError(null);
+        onClose();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -204,6 +223,12 @@ export function CartDrawer({
     onClose();
   };
 
+  const handleGoToCatalog = (e: React.MouseEvent) => {
+    e.preventDefault();
+    handleClose();
+    scrollToSection('catalogo');
+  };
+
   const showTransferBox =
     shipping.paymentMethod === 'Nequi' || shipping.paymentMethod === 'Bancolombia';
   const showPseBox = shipping.paymentMethod === 'Link de Pago / PSE';
@@ -280,7 +305,7 @@ export function CartDrawer({
               </p>
               <a
                 href="#catalogo"
-                onClick={handleClose}
+                onClick={handleGoToCatalog}
                 className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#1A1A1A] px-6 py-2.5 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-colors"
               >
                 <span>Añadir perfumes en el Catálogo</span>
@@ -326,7 +351,7 @@ export function CartDrawer({
                   </p>
                   <a
                     href="#catalogo"
-                    onClick={handleClose}
+                    onClick={handleGoToCatalog}
                     className="shrink-0 rounded-full bg-[#1A1A1A] px-3 py-1.5 text-[11px] font-medium text-[#FAF7F4] hover:bg-[#332E2A]"
                   >
                     Ir al catálogo
@@ -421,7 +446,7 @@ export function CartDrawer({
               {/* Link button to Catalog to Add More Perfumes */}
               <a
                 href="#catalogo"
-                onClick={handleClose}
+                onClick={handleGoToCatalog}
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white border border-[#C5A47E] px-4 py-2.5 text-xs sm:text-sm font-medium text-[#1A1A1A] hover:bg-[#F5EFEA] transition-colors"
               >
                 <Plus className="w-4 h-4 text-[#8E6F4B]" aria-hidden="true" />

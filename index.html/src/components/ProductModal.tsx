@@ -12,7 +12,6 @@ interface ProductModalProps {
 export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProps) {
   const [quantity, setQuantity] = useState(1);
   const onCloseRef = useRef(onClose);
-  const hasPushedHistoryRef = useRef(false);
 
   onCloseRef.current = onClose;
 
@@ -23,34 +22,17 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
 
-    window.history.pushState({ modalOpen: true }, '');
-    hasPushedHistoryRef.current = true;
-
-    const handlePopState = () => {
-      hasPushedHistoryRef.current = false;
-      onCloseRef.current();
-    };
-
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         onCloseRef.current();
       }
     };
 
-    window.addEventListener('popstate', handlePopState);
     window.addEventListener('keydown', handleKeyDown);
 
     return () => {
       document.body.style.overflow = previousOverflow;
-      window.removeEventListener('popstate', handlePopState);
       window.removeEventListener('keydown', handleKeyDown);
-
-      if (hasPushedHistoryRef.current) {
-        hasPushedHistoryRef.current = false;
-        if (window.history.state?.modalOpen) {
-          window.history.back();
-        }
-      }
     };
   }, [perfume]);
 

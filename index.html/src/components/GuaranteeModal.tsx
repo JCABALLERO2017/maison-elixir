@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { ShieldCheck, Sparkles, Truck, X } from 'lucide-react';
+import { scrollToSection } from '../utils/navigation';
 
 interface GuaranteeModalProps {
   isOpen: boolean;
@@ -6,6 +8,20 @@ interface GuaranteeModalProps {
 }
 
 export function GuaranteeModal({ isOpen, onClose }: GuaranteeModalProps) {
+  useEffect(() => {
+    if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   return (
@@ -83,7 +99,11 @@ export function GuaranteeModal({ isOpen, onClose }: GuaranteeModalProps) {
         <div className="mt-7 pt-5 border-t border-[#E5DCD3] flex justify-end">
           <a
             href="#catalogo"
-            onClick={onClose}
+            onClick={(e) => {
+              e.preventDefault();
+              onClose();
+              scrollToSection('catalogo');
+            }}
             className="rounded-full bg-[#1A1A1A] px-6 py-2.5 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-colors"
           >
             Explorar Fragancias

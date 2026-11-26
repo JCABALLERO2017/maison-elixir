@@ -1,13 +1,18 @@
 import { MessageCircle } from 'lucide-react';
 import { STORE_CONFIG } from '../data/perfumes';
+import { scrollToSection } from '../utils/navigation';
 
 export function Footer() {
   return (
-    <footer id="contacto" className="bg-[#FAF7F4] border-t border-[#E5DCD3] py-12">
+    <footer id="contacto" className="scroll-mt-24 bg-[#FAF7F4] border-t border-[#E5DCD3] py-12">
       <div className="mx-auto max-w-[1240px] px-4 sm:px-8 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         <div className="md:col-span-4">
           <a
             href="#inicio"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('inicio');
+            }}
             className="font-serif text-2xl font-medium tracking-tight text-[#1A1A1A]"
           >
             Maison <span className="italic font-normal">Élixir</span>
@@ -80,13 +85,34 @@ export function Footer() {
       <div className="mx-auto max-w-[1240px] px-4 sm:px-8 mt-8 pt-6 border-t border-[#E5DCD3]/70 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#5C534A]">
         <p>© {new Date().getFullYear()} Maison Élixir Colombia. Todos los derechos reservados.</p>
         <div className="flex items-center gap-5">
-          <a href="#catalogo" className="hover:text-[#1A1A1A] transition-colors">
+          <a
+            href="#catalogo"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('catalogo');
+            }}
+            className="hover:text-[#1A1A1A] transition-colors"
+          >
             Catálogo
           </a>
-          <a href="#garantia" className="hover:text-[#1A1A1A] transition-colors">
+          <a
+            href="#garantia"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('garantia');
+            }}
+            className="hover:text-[#1A1A1A] transition-colors"
+          >
             Garantía
           </a>
-          <a href="#pagos" className="hover:text-[#1A1A1A] transition-colors">
+          <a
+            href="#pagos"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection('pagos');
+            }}
+            className="hover:text-[#1A1A1A] transition-colors"
+          >
             Pagos
           </a>
         </div>

@@ -1,5 +1,6 @@
 import { ArrowRight, ShieldCheck, Star } from 'lucide-react';
 import { HERO_IMAGE, SOCIAL_PROOF_THUMB } from '../data/perfumes';
+import { scrollToSection } from '../utils/navigation';
 import { ImageWithFallback } from './ImageWithFallback';
 
 interface HeroSectionProps {
@@ -45,6 +46,10 @@ export function HeroSection({ onOpenGuarantee }: HeroSectionProps) {
             <div className="mt-7 flex flex-wrap items-center gap-3.5">
               <a
                 href="#catalogo"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollToSection('catalogo');
+                }}
                 className="inline-flex items-center gap-2 rounded-full bg-[#1A1A1A] px-7 py-3.5 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-all duration-200 hover:-translate-y-0.5 shadow-[0_10px_25px_rgba(26,26,26,0.12)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C5A47E] whitespace-nowrap shrink-0"
               >
                 <span>Explorar Catálogo</span>

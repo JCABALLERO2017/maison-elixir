@@ -6,6 +6,14 @@ import { ImageWithFallback } from './ImageWithFallback';
 
 interface CatalogSectionProps {
   perfumes: Perfume[];
+  selectedCategory: 'Todos' | PerfumeCategory;
+  onlyBestsellers: boolean;
+  showOffers: boolean;
+  onFilterChange: (next: {
+    category: 'Todos' | PerfumeCategory;
+    onlyBestsellers: boolean;
+    showOffers: boolean;
+  }) => void;
   onAddToCart: (perfume: Perfume) => void;
   onSelectPerfume: (perfume: Perfume) => void;
 }
@@ -20,13 +28,14 @@ const CATEGORIES: Array<'Todos' | PerfumeCategory> = [
 
 export function CatalogSection({
   perfumes,
+  selectedCategory,
+  onlyBestsellers,
+  showOffers,
+  onFilterChange,
   onAddToCart,
   onSelectPerfume,
 }: CatalogSectionProps) {
-  const [selectedCategory, setSelectedCategory] = useState<'Todos' | PerfumeCategory>('Todos');
   const [searchQuery, setSearchQuery] = useState('');
-  const [onlyBestsellers, setOnlyBestsellers] = useState(false);
-  const [showOffers, setShowOffers] = useState(false);
 
   const filteredPerfumes = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
@@ -51,7 +60,7 @@ export function CatalogSection({
   }, [perfumes, selectedCategory, searchQuery, onlyBestsellers]);
 
   return (
-    <section id="catalogo" className="py-16 sm:py-20 bg-[#FAF7F4]">
+    <section id="catalogo" className="scroll-mt-24 py-16 sm:py-20 bg-[#FAF7F4]">
       <div id="mas-vendidos" className="mx-auto max-w-[1240px] px-4 sm:px-8">
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 border-b border-[#E5DCD3]">
@@ -89,11 +98,13 @@ export function CatalogSection({
                   type="button"
                   role="tab"
                   aria-selected={isActive}
-                  onClick={() => {
-                    setSelectedCategory(category);
-                    setOnlyBestsellers(false);
-                    setShowOffers(false);
-                  }}
+                  onClick={() =>
+                    onFilterChange({
+                      category,
+                      onlyBestsellers: false,
+                      showOffers: false,
+                    })
+                  }
                   className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
                       ? 'bg-[#1A1A1A] text-[#FAF7F4]'
@@ -107,11 +118,13 @@ export function CatalogSection({
 
             <button
               type="button"
-              onClick={() => {
-                setSelectedCategory('Todos');
-                setShowOffers(false);
-                setOnlyBestsellers((prev) => !prev);
-              }}
+              onClick={() =>
+                onFilterChange({
+                  category: 'Todos',
+                  onlyBestsellers: !onlyBestsellers,
+                  showOffers: false,
+                })
+              }
               className={`rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                 onlyBestsellers && !showOffers
                   ? 'bg-[#C5A47E] text-[#1A1A1A]'
@@ -125,10 +138,13 @@ export function CatalogSection({
               type="button"
               role="tab"
               aria-selected={showOffers}
-              onClick={() => {
-                setShowOffers(true);
-                setOnlyBestsellers(false);
-              }}
+              onClick={() =>
+                onFilterChange({
+                  category: selectedCategory,
+                  onlyBestsellers: false,
+                  showOffers: true,
+                })
+              }
               className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                 showOffers
                   ? 'bg-[#8E6F4B] text-[#FAF7F4]'
@@ -182,8 +198,11 @@ export function CatalogSection({
             <button
               type="button"
               onClick={() => {
-                setSelectedCategory('Todos');
-                setOnlyBestsellers(false);
+                onFilterChange({
+                  category: 'Todos',
+                  onlyBestsellers: false,
+                  showOffers: false,
+                });
                 setSearchQuery('');
               }}
               className="mt-6 rounded-full bg-[#1A1A1A] px-6 py-2.5 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-colors cursor-pointer"
