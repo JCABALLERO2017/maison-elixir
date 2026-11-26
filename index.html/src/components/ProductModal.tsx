@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Minus, Plus, ShieldCheck, X } from 'lucide-react';
 import { Perfume, formatCOP } from '../data/perfumes';
 import { ImageWithFallback } from './ImageWithFallback';
@@ -11,6 +11,48 @@ interface ProductModalProps {
 
 export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProps) {
   const [quantity, setQuantity] = useState(1);
+  const onCloseRef = useRef(onClose);
+  const hasPushedHistoryRef = useRef(false);
+
+  onCloseRef.current = onClose;
+
+  useEffect(() => {
+    if (!perfume) return;
+
+    setQuantity(1);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    window.history.pushState({ modalOpen: true }, '');
+    hasPushedHistoryRef.current = true;
+
+    const handlePopState = () => {
+      hasPushedHistoryRef.current = false;
+      onCloseRef.current();
+    };
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        onCloseRef.current();
+      }
+    };
+
+    window.addEventListener('popstate', handlePopState);
+    window.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('keydown', handleKeyDown);
+
+      if (hasPushedHistoryRef.current) {
+        hasPushedHistoryRef.current = false;
+        if (window.history.state?.modalOpen) {
+          window.history.back();
+        }
+      }
+    };
+  }, [perfume]);
 
   if (!perfume) return null;
 
@@ -22,28 +64,28 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/45 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#1A1A1A]/45 backdrop-blur-xs"
       role="dialog"
       aria-modal="true"
       aria-labelledby="product-modal-title"
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-3xl rounded-3xl bg-[#FAF7F4] border border-[#E5DCD3] shadow-[0_28px_80px_rgba(26,26,26,0.18)] overflow-hidden grid grid-cols-1 md:grid-cols-12"
+        className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto overscroll-contain rounded-3xl bg-[#FAF7F4] border border-[#E5DCD3] shadow-[0_28px_80px_rgba(26,26,26,0.18)] grid grid-cols-1 md:grid-cols-12"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar detalle de fragancia"
-          className="absolute right-4 top-4 z-10 w-9 h-9 rounded-full bg-white/90 border border-[#E5DCD3] flex items-center justify-center text-[#1A1A1A] hover:bg-white transition-colors cursor-pointer"
+          className="absolute right-4 top-4 z-20 w-9 h-9 rounded-full bg-white/95 border border-[#E5DCD3] flex items-center justify-center text-[#1A1A1A] hover:bg-white shadow-xs transition-colors cursor-pointer"
         >
           <X className="w-4 h-4" />
         </button>
 
         {/* Image Side */}
         <div
-          className={`md:col-span-5 min-h-[260px] ${
+          className={`md:col-span-5 h-56 sm:h-64 md:h-auto md:min-h-[320px] shrink-0 overflow-hidden ${
             perfume.image.startsWith('http') ? 'bg-white' : 'bg-[#F5EFEA]'
           }`}
         >
@@ -58,14 +100,14 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
         </div>
 
         {/* Details Side */}
-        <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
-          <div>
+        <div className="md:col-span-7 flex flex-col justify-between min-w-0">
+          <div className="px-5 pt-5 pb-4 sm:px-8 sm:pt-8 sm:pb-6">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#8E6F4B]">
               {perfume.category} · {perfume.concentration}
             </p>
             <h3
               id="product-modal-title"
-              className="mt-2 font-serif text-3xl font-medium text-[#1A1A1A]"
+              className="mt-2 font-serif text-2xl sm:text-3xl font-medium text-[#1A1A1A]"
             >
               {perfume.name}
             </h3>
@@ -76,7 +118,7 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
             </p>
 
             {/* Olfactory Pyramid */}
-            <div className="mt-6 pt-5 border-t border-[#E5DCD3] space-y-2.5 text-sm">
+            <div className="mt-5 sm:mt-6 pt-4 sm:pt-5 border-t border-[#E5DCD3] space-y-2.5 text-sm">
               <div className="flex items-baseline justify-between gap-4">
                 <span className="text-xs font-semibold uppercase tracking-wider text-[#8E6F4B] shrink-0">
                   Salida
@@ -105,19 +147,19 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
             </div>
           </div>
 
-          {/* Purchase Row */}
-          <div className="mt-7 pt-5 border-t border-[#E5DCD3] flex flex-wrap items-center justify-between gap-4">
+          {/* Sticky Bottom Purchase Bar */}
+          <div className="sticky bottom-0 z-10 bg-[#FAF7F4] border-t border-[#E5DCD3] px-5 py-4 sm:px-8 sm:py-5 shadow-[0_-8px_20px_rgba(26,26,26,0.05)] flex flex-wrap items-center justify-between gap-3 sm:gap-4">
             <div>
-              <p className="tabular-nums text-2xl font-semibold text-[#1A1A1A]">
+              <p className="tabular-nums text-xl sm:text-2xl font-semibold text-[#1A1A1A]">
                 {formatCOP(perfume.price)}
               </p>
-              <p className="text-xs font-semibold text-[#1F7A4C]">
+              <p className="text-[11px] sm:text-xs font-semibold text-[#1F7A4C]">
                 Envío Gratis Incluido · 10% OFF en 2.ª und. · 13% OFF desde 2.ª und. (3+)
               </p>
             </div>
 
-            <div className="flex items-center gap-3">
-              <div className="inline-flex items-center rounded-full bg-white border border-[#E5DCD3] px-2 py-1">
+            <div className="flex items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+              <div className="inline-flex items-center rounded-full bg-white border border-[#E5DCD3] px-2 py-1 shrink-0">
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
@@ -126,7 +168,7 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
                 >
                   <Minus className="w-3.5 h-3.5" />
                 </button>
-                <span className="tabular-nums w-8 text-center text-sm font-semibold text-[#1A1A1A]">
+                <span className="tabular-nums w-7 text-center text-sm font-semibold text-[#1A1A1A]">
                   {quantity}
                 </span>
                 <button
@@ -142,9 +184,9 @@ export function ProductModal({ perfume, onClose, onAddToCart }: ProductModalProp
               <button
                 type="button"
                 onClick={handleAdd}
-                className="rounded-full bg-[#1A1A1A] px-6 py-3 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                className="flex-1 sm:flex-initial rounded-full bg-[#1A1A1A] px-5 sm:px-6 py-3 text-sm font-medium text-[#FAF7F4] hover:bg-[#332E2A] transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
-                Agregar a la bolsa
+                Añadir al carrito
               </button>
             </div>
           </div>
