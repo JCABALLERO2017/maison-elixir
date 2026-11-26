@@ -1,0 +1,6 @@
+{
+  "name": "Maison Élixir — Alta Perfumería 1.1",
+  "description": "Perfumería de alta fijación calidad 1.1 en Colombia. Fragancias exclusivas con más de 10 horas de duración, envíos nacionales y atención personalizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
