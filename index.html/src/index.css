@@ -64,3 +64,25 @@
   }
 }
 
+@keyframes elixir-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-elixir-marquee {
+  display: flex;
+  width: max-content;
+  animation: elixir-marquee 18s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-elixir-marquee {
+    animation: none;
+  }
+}
+

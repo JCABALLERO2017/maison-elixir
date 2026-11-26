@@ -49,8 +49,18 @@ export function Navbar({
   return (
     <div className="sticky top-0 z-40 w-full">
       {/* Slim Top Trust Bar */}
-      <div className="bg-[#1A1A1A] text-[#FAF7F4] py-2 px-4 text-center">
-        <p className="text-[11px] sm:text-xs font-medium tracking-wide truncate">
+      <div className="bg-[#1A1A1A] text-[#FAF7F4] py-2 overflow-hidden">
+        <div className="md:hidden overflow-hidden">
+          <div className="animate-elixir-marquee text-[11px] font-medium tracking-wide whitespace-nowrap">
+            <span className="pr-10">
+              Envío Gratis Incluido a toda Colombia | 10% OFF en 2.ª und. · 13% OFF desde 2.ª und. (3+) | Pago Contraentrega
+            </span>
+            <span aria-hidden="true" className="pr-10">
+              Envío Gratis Incluido a toda Colombia | 10% OFF en 2.ª und. · 13% OFF desde 2.ª und. (3+) | Pago Contraentrega
+            </span>
+          </div>
+        </div>
+        <p className="hidden md:block px-4 text-center text-xs font-medium tracking-wide truncate">
           Envío Gratis Incluido a toda Colombia | 10% OFF en 2.ª und. · 13% OFF desde 2.ª und. (3+) | Pago Contraentrega
         </p>
       </div>
