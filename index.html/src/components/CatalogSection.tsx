@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { ChevronDown, Clock, Plus, Search, Tag, Truck, X } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { Clock, Plus, Search, Tag, Truck, X } from 'lucide-react';
 import { Perfume, PerfumeCategory, formatCOP } from '../data/perfumes';
 import { ComboBuilder } from './ComboBuilder';
 import { ImageWithFallback } from './ImageWithFallback';
@@ -36,11 +36,6 @@ export function CatalogSection({
   onSelectPerfume,
 }: CatalogSectionProps) {
   const [searchQuery, setSearchQuery] = useState('');
-  const [visibleCount, setVisibleCount] = useState(48);
-
-  useEffect(() => {
-    setVisibleCount(48);
-  }, [selectedCategory, onlyBestsellers, showOffers, searchQuery]);
 
   const filteredPerfumes = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
@@ -216,9 +211,8 @@ export function CatalogSection({
             </button>
           </div>
         ) : (
-          <>
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {filteredPerfumes.slice(0, visibleCount).map((perfume) => (
+            {filteredPerfumes.map((perfume) => (
               <article
                 key={perfume.id}
                 className="group flex flex-col rounded-2xl bg-white border border-[#E5DCD3] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(26,26,26,0.06)]"
@@ -297,23 +291,6 @@ export function CatalogSection({
               </article>
             ))}
           </div>
-
-          {filteredPerfumes.length > visibleCount && (
-            <div className="mt-10 flex flex-col items-center gap-3">
-              <p className="text-xs text-[#5C534A]">
-                Mostrando {Math.min(visibleCount, filteredPerfumes.length)} de {filteredPerfumes.length} fragancias
-              </p>
-              <button
-                type="button"
-                onClick={() => setVisibleCount((prev) => prev + 48)}
-                className="inline-flex items-center gap-2 rounded-full bg-white border border-[#C5A47E] px-7 py-3 text-sm font-medium text-[#1A1A1A] hover:bg-[#F5EFEA] transition-colors cursor-pointer"
-              >
-                <span>Ver más fragancias ({filteredPerfumes.length - visibleCount} restantes)</span>
-                <ChevronDown className="w-4 h-4 text-[#8E6F4B]" aria-hidden="true" />
-              </button>
-            </div>
-          )}
-          </>
         )}
       </div>
     </section>

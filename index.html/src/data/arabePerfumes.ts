@@ -11,7 +11,7 @@ export const EXTRA_ARABE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/st_musamam_black_1795790970726.jpg",
+    "image": "https://esenciayestilo.com.co/uploads/perfumes/nur-noir.png?v=1793292206",
     "description": "Fragancia árabe de alta fijación (Lattafa Perfumes). Apertura de lavanda, nuez moscada, bergamota, salvia sobre un corazón de geranio, rosa, cedro y fondo envolvente de madera de arce, pachulí, haba tonka, cacao, ambroxan.",
     "notes": {
       "top": "Lavanda, Nuez moscada, Bergamota, Salvia",
@@ -29,7 +29,7 @@ export const EXTRA_ARABE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_new_york_dreams_1795790971783.jpg",
+    "image": "https://esenciayestilo.com.co/uploads/perfumes/neon-city.png?v=1793299280",
     "description": "Fragancia árabe de alta fijación (Lattafa Perfumes). Apertura de cereza, pimienta negra, nuez moscada sobre un corazón de mimosa, rosa, muguete, coñac y fondo envolvente de pachulí, labdano, cedro, musgo de roble.",
     "notes": {
       "top": "Cereza, Pimienta negra, Nuez moscada",
@@ -47,7 +47,7 @@ export const EXTRA_ARABE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/st_musamam_white_1795790972237.jpg",
+    "image": "https://esenciayestilo.com.co/uploads/perfumes/nur-white.png?v=1793292092",
     "description": "Fragancia árabe de alta fijación (Lattafa Perfumes). Apertura de especias, bergamota, naranja sobre un corazón de coco, ylang-ylang, ambroxan y fondo envolvente de sándalo, almizcle, benjuí.",
     "notes": {
       "top": "Especias, Bergamota, Naranja",
@@ -83,7 +83,7 @@ export const EXTRA_ARABE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_9am_femme_1795790972766.jpg",
+    "image": "https://esenciayestilo.com.co/uploads/perfumes/at-day-femme.png?v=1793368571",
     "description": "Fragancia árabe de alta fijación (Afnan). Apertura de mandarina, bergamota, pomelo sobre un corazón de grosella negra, frambuesa y fondo envolvente de almizcle, naranja, ámbar.",
     "notes": {
       "top": "Mandarina, Bergamota, Pomelo",
@@ -215,24 +215,6 @@ export const EXTRA_ARABE_PERFUMES: Perfume[] = [
       "top": "Especias, Pimienta de Jamaica, Mandarina",
       "heart": "Incienso, Labdano, Azahar, Pachulí",
       "base": "Praliné, Tabaco, Ámbar, Haba tonka, Benjuí"
-    }
-  },
-  {
-    "id": "khamrah-waha",
-    "name": "Khamrah Waha Lattafa",
-    "brand": "Lattafa Perfumes · Calidad 1.1",
-    "category": "Árabes",
-    "family": "Aromático Acuático",
-    "price": 126000,
-    "volume": "100 ml",
-    "concentration": "Extrait 1.1",
-    "longevity": "Duración: 10-12 hrs",
-    "image": "https://media.falabella.com/falabellaCO/155739495_01/public",
-    "description": "Fragancia árabe masculina aromática acuática (Lattafa Perfumes). Apertura vibrante cítrica de bergamota y yuzu con enebro y jengibre, corazón marino de pepino, sal de mar, salvia e iris, y fondo amaderado envolvente de vainilla, haba tonka, Akigalawood, almizcle y Ambrofix.",
-    "notes": {
-      "top": "Bergamota, Yuzu, Enebro, Jengibre",
-      "heart": "Pepino, Sal de mar, Salvia, Iris",
-      "base": "Vainilla, Haba tonka, Akigalawood, Almizcle, Ambrofix"
     }
   },
   {

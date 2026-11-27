@@ -30,7 +30,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/studio_delilah_travertine_1795725605088.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Delilah_1.jpg?v=1785513378",
     "description": "Maison Alhambra Delilah es una fragancia de la familia olfativa Floral para Mujeres.",
     "notes": {
       "top": "Ruibarbo, Lichi, Bergamota",
@@ -49,7 +49,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/studio_velvet_rose_1795725605960.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/BhararaMastPerfumeVelvetRose_e7c5e8fa-720b-4d57-8b0b-d9a161b16fc4.jpg?v=1787243529",
     "description": "VELVET ROSE es un exquisito perfume árabe de alta gama, despierta tus atrevidos sentidos entre aromas tropicales, elegantes notas afrodisíacas, y con el paso de los minutos sentirás chispeantes tonos dulces y cálidos con un...",
     "notes": {
       "top": "Rosa, Frutas rojas, Bergamota",
@@ -68,7 +68,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/studio_nautica_voyage_1795725606467.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Nautica_Voyage_2.jpg?v=1787348073",
     "description": "Lánzate a la aventura. El eau de toilette para hombre Nautica Voyage te proporcionará todo el frescor y la determinación que necesitas en todos tus viajes.",
     "notes": {
       "top": "Hojas verdes, Manzana",
@@ -182,7 +182,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/studio_montblanc_starwalker_1795725607331.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/7c37928e-60b8-490d-90c7-410af34effb3.jpg?v=1794593619",
     "description": "Prueba la energía palpitante que circula por las venas de cualquier hombre de verdad. El eau de toilette Montblanc Starwalker atraerá la atención y la admiración de tu entorno.",
     "notes": {
       "top": "Bambú, Bergamota, Mandarina",
@@ -201,7 +201,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/st_urban_elixir_1795790598672.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Armaf_Club_De_Nuit_Urban_Man_Elixir.jpg?v=1788828922",
     "description": "El aroma irresistible de Urban Man Elixir Descubre la esencia masculina y moderna de Armaf Club de Nuit Urban Man Elixir. Este perfume cautivador combina notas frescas y especiadas con un toque cálido y amaderado.",
     "notes": {
       "top": "Bergamota, Pimienta rosa, Jazmín, Flor de azahar",
@@ -258,7 +258,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/st_nitro_red_1795790598933.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/DumontNitroRed.jpg?v=1790791842",
     "description": "Descubre el nuevo Dumont Nitro Red, una fragancia que combina magistralmente notas ozónicas, acuáticas, ámbar, afrutadas y amaderadas. Este perfume ofrece una experiencia olfativa refrescante y enérgica, evocando la sensación...",
     "notes": {
       "top": "Manzana, Lavanda, Bergamota",
@@ -277,7 +277,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_bright_crystal_1795790599186.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Versace_Bright_Crystal_Absolu.jpg?v=1793207769",
     "description": "Resalta tu sensualidad y elegancia femeninas. El eau de parfum Versace Bright Crystal Absolu, que enlaza con el éxito de su predecesora Bright Crystal, es un nuevo tesoro entre las joyas de la perfumería.",
     "notes": {
       "top": "Granada, Yuzu, Notas acuáticas",
@@ -315,7 +315,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/studio_versace_homme_1795725609213.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/7e5cee78-4ac2-4070-a6d4-30a15cf10c51.jpg?v=1794595995",
     "description": "Un clásico para hombre con apariencia moderna, así es el eau de toilette Versace Pour Homme. Representa la personalidad del hombre actual y seguro de sí mismo, que es inquieto, espontáneo y, al mismo tiempo, capaz de vivir sin...",
     "notes": {
       "top": "Limón, Bergamota, Neroli, Rosa de mayo",
@@ -334,7 +334,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_light_blue_intense_1795790600284.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/Dolce_Gabbana_Light_Blue_Eau_Intense_For_Women_1.jpg?v=1793230296",
     "description": "Descubre Dolce & Gabbana Light Blue Eau Intense, una fragancia que encapsula la frescura y la elegancia en cada gota. Este perfume para mujeres es una versión intensificada del clásico Light Blue, ofreciendo una experiencia...",
     "notes": {
       "top": "Limón, Manzana Granny Smith",
@@ -353,7 +353,7 @@ export const EXTRA_BESTSELLERS_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 12-14 hrs",
-    "image": "/src/assets/images/st_lychee_fiyi_1795790600286.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0847/7553/4899/files/AnotherlablycheFiyi88.jpg?v=1785178620",
     "description": "La Dulzura Exótica, la Frescura Tropical y la Elegancia Contemporánea Another Lab Lyche Fiyi 88 es una fragancia que captura la esencia de un paraíso tropical, donde la frescura de las frutas exóticas y la suavidad de las...",
     "notes": {
       "top": "Lichi, Grosella negra, Bergamota",

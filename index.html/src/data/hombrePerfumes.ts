@@ -101,7 +101,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_212_men_nyc_1795790706267.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/212MENNYC2.jpg?v=1749733092",
     "description": "La esencia del hombre audaz, magnético y protagonista. Una fragancia vibrante que combina notas orientales y amaderadas para crear un aroma sofisticado, perfecto para quien domina la noche con estilo y confianza.",
     "notes": {
       "top": "Fresca y energizante, con un toque cítrico y especiado",
@@ -119,7 +119,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_212_vip_men_1795790744170.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/212VIPMEN2.jpg?v=1749733043",
     "description": "Fragancia vibrante y sofisticada con notas orientales y amaderadas , creada para el hombre que ilumina la noche. Un elixir que combina energía festiva con elegancia, diseñado para el auténtico protagonista.",
     "notes": {
       "top": "Mandarina y cardamomo, con un toque de pimienta rosa eléctrica",
@@ -155,7 +155,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_bharara_viking_1795790707253.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/BHARARAKINGVIKING1.jpg?v=1749818132",
     "description": "Una fragancia masculina que encarna el espíritu nórdico moderno , fusionando frescura vibrante con sofisticación atemporal. Una composición olfativa donde la energía cítrica se transforma en calidez seductora, para el hombre que domina todos los escenarios con elegancia innata.",
     "notes": {
       "top": "Naranja valenciana, limón siciliano y bergamota calabresa, con un toque de jengibre cristalizado",
@@ -173,7 +173,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_bharara_kashmir_1795790744257.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/BHARARAKINGKASHMIR1_671add34-fa4e-495f-b3a2-281eef927a00.jpg?v=1749818172",
     "description": "Una fragancia unisex que fusiona la elegancia de las maderas preciosas con la sofisticación de notas florales y especiadas. Un viaje olfativo donde la frescura nórdica se encuentra con el calor de Cachemira, creando un equilibrio perfecto entre fuerza y delicadeza.",
     "notes": {
       "top": "Bergamota glaciar y pimienta rosa, con un toque de cardamomo del Himalaya",
@@ -191,7 +191,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_bharara_parfum_1795790745039.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/BHARARAKINGPARFUM2.jpg?v=1749818195",
     "description": "Una fragancia masculina que fusiona frescura vibrante y sofisticación atemporal . Una sinfonía olfativa donde los cítricos radiantes dan paso a la dulzura afrutada, culminando en una base cálida que perdura.",
     "notes": {
       "top": "Naranja sanguina, limón siciliano y bergamota calabresa, con un toque de pimienta rosa",
@@ -227,7 +227,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_le_beau_parfum_1795790745431.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/LEBEAULEPARFUM1.jpg?v=1749746365",
     "description": "Fragancia seductora y exótica , una mezcla audaz de coco cremoso y haba tonka con maderas voluptuosas. Un elixir que envuelve en un aura de magnetismo tropical y sofisticación irresistible.",
     "notes": {
       "top": "Coco fresco y almendra, con un toque de cardamomo especiado",
@@ -245,7 +245,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_issey_miyake_1795790746303.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/ISSEYMIYAKEMEN1.jpg?v=1749746066",
     "description": "Fragancia de frescura cítrica con un toque especiado y amaderado . Una creación equilibrada que combina ligereza y carácter, diseñada para el hombre contemporáneo que valora la elegancia discreta.",
     "notes": {
       "top": "Bergamota y mandarina, con un toque de cardamomo",
@@ -263,7 +263,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_212_vip_black_1795790706098.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/212VIPBLACK2.jpg?v=1749732961",
     "description": "Fragancia intensa y magnética con toques orientales y aromáticos , creada para noches de leyenda. Un elixir que encapsula la energía vibrante de la vida nocturna y la sofisticación urbana.",
     "notes": {
       "top": "Pimienta negra y toronja rosa, con un toque de lavanda moderna",
@@ -281,7 +281,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_moschino_toy_boy_1795790746413.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/MOSCHINO_TOY_BOY_2.jpg?v=1793301600",
     "description": "Moschino Toy Boy Elegancia masculina con un espíritu rebelde. Toy Boy combina especias vibrantes, rosas sofisticadas y maderas intensas, creando una fragancia moderna, provocadora y llena de personalidad.",
     "notes": {
       "top": "Bergamota, Especias frescas",
@@ -299,7 +299,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_invictus_men_1795790819930.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/INVICTUS1.jpg?v=1749732610",
     "description": "Fragancia fresca y poderosa que combina notas marinas y amaderadas , creada para el hombre triunfador que irradia seguridad. Un aroma que evoca victorias con elegancia.",
     "notes": {
       "top": "Toronja y notas acuáticas, con un toque de laurel vibrante",
@@ -317,7 +317,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_paradise_garden_1795790821492.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/LEBEAUPARADISEGARDEN1.jpg?v=1749746730",
     "description": "Un viaje olfativo al paraíso: donde la frescura tropical se funde con la sensualidad de la flor de azahar y el calor de maderas exóticas. Una fragancia masculina que transporta a playas vírgenes y noches de eterna seducción.",
     "notes": {
       "top": "Lima tropical y coco fresco, con un toque de piña salvaje",
@@ -335,7 +335,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_creed_silver_1795790821584.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/CREEDSILVER2.jpg?v=1749733159",
     "description": "Fragancia fresca y aristocrática con notas cítricas y acuáticas , inspirada en los manantiales alpinos. Una sinfonía olfativa que captura el aire puro de las cumbres nevadas y la pureza del agua glacial.",
     "notes": {
       "top": "Bergamota italiana y mandarina verde, con un toque de petit grain",
@@ -353,7 +353,7 @@ export const EXTRA_HOMBRE_PERFUMES: Perfume[] = [
     "volume": "100 ml",
     "concentration": "Extrait 1.1",
     "longevity": "Duración: 10-12 hrs",
-    "image": "/src/assets/images/st_million_royal_1795790821827.jpg",
+    "image": "https://cdn.shopify.com/s/files/1/0943/2019/7906/files/ONEMILLIONROYAL1.jpg?v=1749732484",
     "description": "La versión más intensa y elegante de la icónica fragancia. Notas amaderadas y especiadas se entrelazan para crear un aroma que refleja poder y distinción masculina, reservado para quienes exigen excelencia.",
     "notes": {
       "top": "Bergamota italiana y cardamomo, con un tope de pimienta rosa. ▸",
