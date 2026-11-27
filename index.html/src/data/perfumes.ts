@@ -5,6 +5,7 @@ import { EXTRA_HOMBRE_PERFUMES } from './hombrePerfumes';
 import { EXTRA_HOMBRE_PERFUMES_2 } from './extraHombrePerfumes';
 import { EXTRA_MUJER_PERFUMES } from './mujerPerfumes';
 import { EXTRA_NICHE_PERFUMES } from './nichePerfumes';
+import { EXTRA_FALABELLA_PERFUMES } from './falabellaPerfumes';
 
 export type PerfumeCategory = 'Hombre' | 'Mujer' | 'Árabes' | 'Nicho';
 
@@ -619,6 +620,7 @@ export const PERFUMES: Perfume[] = [
   ...EXTRA_HOMBRE_PERFUMES,
   ...EXTRA_HOMBRE_PERFUMES_2,
   ...EXTRA_MUJER_PERFUMES,
+  ...EXTRA_FALABELLA_PERFUMES,
 ];
 
 export function formatCOP(amount: number): string {
